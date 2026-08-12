@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "required": ["answer", "pages_read", "confident"],
+  "properties": {
+    "answer":     { "type": "string" },
+    "pages_read": { "type": "array", "items": { "type": "string" } },
+    "confident":  { "type": "boolean" }
+  }
+}

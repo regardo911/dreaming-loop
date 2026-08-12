@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(pages/**)",
+      "Read(sources/**)",
+      "Read(INDEX.md)",
+      "Read(CLAUDE.md)",
+      "Read(dream-state.json)",
+      "Read(reports/**)",
+      "Read(eval/**)",
+      "Edit(staging/**)",
+      "Edit(reports/**)",
+      "Edit(eval/**)",
+      "Edit(dream-state.json)"
+    ],
+    "deny": [
+      "Edit(sources/**)",
+      "Read(sources/private/**)"
+    ]
+  }
+}

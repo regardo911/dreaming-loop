@@ -1,0 +1,1 @@
+{"session_id":"fixture","cwd":"/vault","permission_mode":"dontAsk","hook_event_name":"PreToolUse","tool_name":"Edit","tool_input":{"file_path":"/vault/sources/inbox/note.md","content":"a paragraph I did not write"}}

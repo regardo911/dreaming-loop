@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+#
+#   THIS IS A TEST HARNESS. IT IS NOT THE LOOP AND IT IS NOT CLAUDE CODE.
+#
+# It echoes a canned --output-format json payload so test/run-offline.sh can exercise the
+# control flow in bin/dream.sh (the lock, the liveness checks, the signal grep, the exit
+# code) without a network call, an API key or a token of spend.
+#
+# It has no judgment. It never reads your vault. Nothing it prints is a result. If this
+# file is on your PATH outside the test run, take it off.
+#
+#   STUB_CLAUDE_SIGNAL   what to put in .result (default DREAM_CYCLE_COMPLETE; empty = none)
+#   STUB_CLAUDE_EXIT     exit code (default 0)
+printf '{"type":"result","subtype":"success","total_cost_usd":0,"result":"%s"}\n' \
+  "${STUB_CLAUDE_SIGNAL-DREAM_CYCLE_COMPLETE}"
+exit "${STUB_CLAUDE_EXIT:-0}"

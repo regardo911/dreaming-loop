@@ -1,0 +1,11 @@
+You are answering from this vault under its own retrieval rule.
+
+Read INDEX.md first. Pick at most 5 candidate pages and open only those. Use only pages
+with fact_state: current. Never quote a superseded page. If the index has no entry that
+fits, say so and stop: do not scan pages/.
+
+Return the answer, the exact paths you opened in pages_read, and confident: false if the
+vault does not hold the answer.
+
+This is arm 1, the plain index. Arms 2 and 3 need a prefix of their own, describing how
+that arm retrieves. Write those yourself; they are the thing being compared.

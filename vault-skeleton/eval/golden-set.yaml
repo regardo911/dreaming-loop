@@ -1,0 +1,51 @@
+# eval/golden-set.yaml - Chapter 8. Twenty questions minimum, including at least three
+# superseded traps and three should-fails. Use questions you have ACTUALLY asked: go
+# through your own history rather than inventing plausible ones, because invented
+# questions are unconsciously written to match the pages you remember writing.
+#
+# k is 5, because Chapter 6's retrieval rule permits five reads. So the number you get
+# is recall@5 and it describes your real system.
+#
+# This file ships empty on purpose. The three stanzas printed at ch08:74-93 are the
+# format, and they are the author's questions about the author's vault:
+#
+#   - id: q01
+#     question: "How does this project deploy?"
+#     expect_page: pages/deployment-github-action.md
+#     expect_answer: "push to main triggers .github/workflows/deploy.yml"
+#     must_not_return: pages/deployment.md   # superseded; returning it is a fail
+#     class: superseded-trap
+#
+#   - id: q07
+#     question: "What is Acme's current engagement status?"
+#     expect_page: pages/acme/scope.md
+#     expect_answer: "signed off, in delivery"
+#     class: volatile
+#
+#   - id: q19
+#     question: "What did we decide about rate limiting in the mobile client?"
+#     expect_page: null                      # not in the vault
+#     expect_answer: null
+#     class: should-fail
+#
+# Fill the three below, then keep going to at least q20. Budget an hour. It is the
+# single highest-value hour in the book and you re-run this file every month.
+
+- id: q01
+  question: ""
+  expect_page: ""
+  expect_answer: ""
+  must_not_return: ""
+  class: superseded-trap
+
+- id: q02
+  question: ""
+  expect_page: ""
+  expect_answer: ""
+  class: volatile
+
+- id: q03
+  question: ""
+  expect_page: null
+  expect_answer: null
+  class: should-fail
